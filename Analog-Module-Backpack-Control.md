@@ -4,8 +4,8 @@ The branch [analog-module-control](https://github.com/pkendall64/hdzero-goggle/t
 
 For this to work, you need to solder 3 small wires to your module bay as follows...
 
-![IMG_0311 Medium](https://user-images.githubusercontent.com/512740/222871212-501fdc95-3ad2-4755-8397-0f39fa480cfb.png | width=250)
-![IMG_0310 Medium](https://user-images.githubusercontent.com/512740/222871226-daae6215-8919-4412-bac8-daae1195ace4.png | width=250)
+![IMG_0311 Medium](https://user-images.githubusercontent.com/512740/222871212-501fdc95-3ad2-4755-8397-0f39fa480cfb.png)
+![IMG_0310 Medium](https://user-images.githubusercontent.com/512740/222871226-daae6215-8919-4412-bac8-daae1195ace4.png)
 
 Solder 3 enamelled copper wires (or other small gauge wire) to the 3 pins show on the connector that plugs into the HDZero goggles.
 
