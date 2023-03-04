@@ -1,7 +1,8 @@
 # Supported Modules
 
 * rapidFIRE - full control (supports selecting rapidFIRE mode 1, 2 or legacy mode)
-* Steadyview or Steadyview-X - full control (supports selecting Mix 1, 2, 3 or Diversity mode)
+* Steadyview - full control (supports selecting Mix 1, 2, 3 or Diversity mode)
+* Steadyview-X - full control (does NOT support selecting Mix 1, 2, 3 or Diversity mode, this is a limitation of the software UART used to program the module)
 * TBS Fusion - limited to switch mode (i.e. only can select 1 of 8 favourite channels)
 * Any module that allows selecting 1 of 8 channels with the buttons on other goggles
 
@@ -25,4 +26,8 @@ Thats all thats needed for the hardware side of the things.
 # Firmware Mods
 
 The firmware can be built yourself if you're ok with that or can be downloaded from github by visiting https://github.com/pkendall64/hdzero-goggle/actions?query=branch%3Aanalog-module-control and selecting the top entry and downloading the `HDZERO_GOGGLE-xxxxxxx.bin` and flashing to your goggles.
+
+Once you have the firmware flashed there will be an extra entry on the main menu, `Module Bay`. This will allow you to select the type of module and any other settings supported by that specific module.
+
+If you have a TBS Fusion or an older module that allows channel selection using the buttons on Fatshark goggles, that selecting `Switch` as the module type will allow that same behaviour and the channels will be labelled `X1` thru `X8`.
 
