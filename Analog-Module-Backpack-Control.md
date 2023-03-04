@@ -1,3 +1,10 @@
+# Supported Modules
+
+* rapidFIRE - full control (supports selecting rapidFIRE mode 1, 2 or legacy mode)
+* Steadyview or Steadyview-X - full control (supports selecting Mix 1, 2, 3 or Diversity mode)
+* TBS Fusion - limited to switch mode (i.e. only can select 1 of 8 favourite channels)
+* Any module that allows selecting 1 of 8 channels with the buttons on other goggles
+
 # Hardware mods
 
 The branch [analog-module-control](https://github.com/pkendall64/hdzero-goggle/tree/analog-module-control) allows you to control the channel using the HDZero goggles in the same way as with digital i.e. using the jog dial to select the channel or even using the goggles ELRS backpack function.
@@ -19,9 +26,3 @@ Thats all thats needed for the hardware side of the things.
 
 The firmware can be built yourself if you're ok with that or can be downloaded from github by visiting https://github.com/pkendall64/hdzero-goggle/actions?query=branch%3Aanalog-module-control and selecting the top entry and downloading the `HDZERO_GOGGLE-xxxxxxx.bin` and flashing to your goggles.
 
-# Supported Modules
-
-* rapidFIRE - full control (supports selecting rapidFIRE mode 1, 2 or legacy mode)
-* Steadyview or Steadyview-X - full control (supports selecting Mix 1, 2, 3 or Diversity mode)
-* TBS Fusion - limited to switch mode (i.e. only can select 1 of 8 favourite channels)
-* Any module that allows selecting 1 of 8 channels with the buttons on other goggles
