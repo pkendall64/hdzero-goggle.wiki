@@ -31,7 +31,8 @@ Once you have the firmware flashed there will be an extra entry on the main menu
 
 If you have a TBS Fusion or an older module that allows channel selection using the buttons on Fatshark goggles, that selecting `Switch` as the module type will allow that same behaviour and the channels will be labelled `X1` thru `X8`.
 
-![IMG_0313 Medium](https://user-images.githubusercontent.com/512740/222875579-43ca1903-0e96-4e1d-ac12-ac3a2f109d16.png)
-
+| rapidFIRE | Steadyview |
+| --- | --- |
+| <img src="https://user-images.githubusercontent.com/512740/222875579-43ca1903-0e96-4e1d-ac12-ac3a2f109d16.png" width="400"> | <img src="https://user-images.githubusercontent.com/512740/222931743-ec66467a-d381-4967-8c69-67e31b2721fe.png" width="400"> |
 
 
