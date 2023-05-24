@@ -21,7 +21,7 @@ Then route the wires to the other side of the board being careful to leave space
 
 Solder the wires to the 9-pin module connecter in the positions shown. Feed the `Pin 2` wire under the module connector and solder to the connector leg.
 
-For the Steadyview Receiver you will also need to slide a very sharp knife under the plastic and cut pin 8 (the circled one). Be very careful to not cut any other pins. Once you've cut it, heat it with a soldering iron to remove the part you have cut from the PCB.
+For the Steadyview (non-X model) Receiver you will also need gently pry up black plastic and desolder pin 8 (the circled one). Be very careful to pry the plastic up evenly from both ends so as not to bend or break any of connectors. Once you've desoldered the connection from pin 8, gently push the plastic housing back on.
 
 <img src="https://github.com/pkendall64/hdzero-goggle/assets/512740/47aff107-fb84-444b-8033-7dfe3fa1e336" width="400">
 
