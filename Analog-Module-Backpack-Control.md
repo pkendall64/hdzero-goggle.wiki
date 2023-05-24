@@ -25,7 +25,7 @@ For the Steadyview Receiver you will also need to slide a very sharp knife under
 
 <img src="https://github.com/pkendall64/hdzero-goggle/assets/512740/47aff107-fb84-444b-8033-7dfe3fa1e336" width="400">
 
-This is necessary as this pin is connected to RSSI on the receiver and GND on the HDZero module bay. If this is left in-tact it will not do Diversity or mix modes properly.
+This is necessary as this pin is connected to RSSI on the receiver and GND on the HDZero module bay. If this is left intact it will not do Diversity or mix modes properly.
 
 Thats all thats needed for the hardware side of the things.
 
