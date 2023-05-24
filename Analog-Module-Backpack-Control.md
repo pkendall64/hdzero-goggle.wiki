@@ -1,8 +1,8 @@
 # Supported Modules
 
 * rapidFIRE - full control (supports selecting rapidFIRE mode 1, 2 or legacy mode)
-* Steadyview - full control (supports selecting Mix 1, 2, 3 or Diversity mode)
-* Steadyview-X - full control (does NOT support selecting Mix 1, 2, 3 or Diversity mode, this is a limitation of the software UART used to program the module)
+* Steadyview - full control on Batch 2 goggles (supports selecting Mix 1, 2, 3 or Diversity mode)
+* Steadyview-X - full control (supports selecting Mix 1, 2, 3 or Diversity mode)
 * TBS Fusion - limited to switch mode (i.e. only can select 1 of 8 favourite channels)
 * Any module that allows selecting 1 of 8 channels with the buttons on other goggles
 
@@ -20,6 +20,12 @@ Solder 3 enamelled copper wires (or other small gauge wire) to the 3 pins show o
 Then route the wires to the other side of the board being careful to leave space for the screw heads and keeping the wires away from where the module will press down on the board.
 
 Solder the wires to the 9-pin module connecter in the positions shown. Feed the `Pin 2` wire under the module connector and solder to the connector leg.
+
+For the Steadyview Receiver you will also need to slide a very sharp knife under the plastic and cut pin 8 (the circled one). Be very careful to not cut any other pins. Once you've cut it, heat it with a soldering iron to remove the part you have cut from the PCB.
+
+<img src="https://github.com/pkendall64/hdzero-goggle/assets/512740/47aff107-fb84-444b-8033-7dfe3fa1e336" width="400">
+
+This is necessary as this pin is connected to RSSI on the receiver and GND on the HDZero module bay. If this is left in-tact it will not do Diversity or mix modes properly.
 
 Thats all thats needed for the hardware side of the things.
 
